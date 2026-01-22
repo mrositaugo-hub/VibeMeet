@@ -1,0 +1,9 @@
+{
+  "name": "VibeMeet",
+  "description": "A luxury social ecosystem featuring AI-enhanced committees, anonymous crush matching, and dynamic feeds.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
